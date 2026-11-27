@@ -1,0 +1,4 @@
+NAME                          IMAGE                       COMMAND                  SERVICE   CREATED        STATUS                  PORTS
+soenfo-tp5-validation-api-1   soenfo-tp5-validation-api   "python -m uvicorn a…"   api       1 second ago   Up Less than a second   127.0.0.1:8000->8000/tcp
+/service/models false
+

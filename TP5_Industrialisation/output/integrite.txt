@@ -1,0 +1,12 @@
+Identique au TP4 : src\initial.py
+Identique au TP4 : src\sales_processing.py
+Identique au TP4 : src\storage.py
+Identique au TP4 : src\__init__.py
+Identique au TP4 : data\sales_data.csv
+Identique au TP4 : scripts\run_pipeline.py
+Identique au TP4 : scripts\train_model.py
+Identique au TP4 : scripts\__init__.py
+Documentation : liens locaux et signatures vérifiés dans 6 pages.
+Wheel : packages app et src, sources vérifiées, aucune donnée ni modèle embarqué.
+uvicorn-json.txt : 12 requêtes corrélées, statuts 200/401/429, aucune clé.
+docker-logs.txt : 12 requêtes corrélées, statuts 200/401/429, aucune clé.

@@ -1,9 +1,12 @@
 # Travaux Software Engineering — livraison complète
 
-Cette archive contient deux **projets Python locaux complets**, prêts à ouvrir dans VS Code.
+Ce dépôt rassemble trois projets Python, prêts à ouvrir dans VS Code.
 
 1. **TP3_Integration/** : solution TP1 complétée, unités TP2, intégrations TP3, Ruff et pre-commit.
 2. **TP4_FastAPI/** : même base conservée, plus entraînement ML, modèle sauvegardé et API REST.
+3. [**TP5_Industrialisation/**](TP5_Industrialisation/README.md) ajoute la configuration, la sécurité de l’API, Docker, la distribution Poetry et la documentation Sphinx.
+
+[![CI du TP5](https://github.com/Bahaeddinesaim/SOFT-ENG/actions/workflows/ci.yml/badge.svg)](https://github.com/Bahaeddinesaim/SOFT-ENG/actions/workflows/ci.yml)
 
 Ouvrir le README du dossier souhaité ; toutes les commandes partent de sa racine.
 Les environnements .venv doivent être créés localement, ils ne sont pas inclus.

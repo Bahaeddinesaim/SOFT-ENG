@@ -1,0 +1,21 @@
+diff --git a/src/sales_processing.py b/src/sales_processing.py
+index 9132336..ac95c51 100644
+--- a/src/sales_processing.py
++++ b/src/sales_processing.py
+@@ -6,6 +6,7 @@ import numpy as np
+ import pandas as pd
+ import requests
+ 
++DEFAULT_COUNTRY = "Unknown"
+ REQUIRED_COLUMNS = {
+     "order_id",
+     "order_date",
+@@ -60,7 +61,7 @@ def clean_sales_data(data: pd.DataFrame) -> pd.DataFrame:
+     result = result.loc[valid].copy()
+     result["quantity"] = result["quantity"].astype(int)
+     result["customer_country"] = (
+-        result["customer_country"].fillna("Unknown").replace("", "Unknown")
++        result["customer_country"].fillna(DEFAULT_COUNTRY).replace("", DEFAULT_COUNTRY)
+     )
+     return result.reset_index(drop=True)
+ 

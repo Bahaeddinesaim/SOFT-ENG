@@ -1,0 +1,29 @@
+api-1  | INFO:     Started server process [1]
+api-1  | INFO:     Waiting for application startup.
+api-1  | {"model_version": "1.0.0", "event": "model_loaded", "level": "info", "timestamp": "2026-11-27T09:29:34.553161Z"}
+api-1  | INFO:     Application startup complete.
+api-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1  | {"request_id": "5843df62-eebe-44b1-9339-8725754a185d", "method": "GET", "status": 200, "duration_ms": 2.21, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:34.899815Z"}
+api-1  | INFO:     172.19.0.1:47782 - "GET /health HTTP/1.1" 200 OK
+api-1  | {"request_id": "f0dcaa26-8f01-4586-9ab5-f4b795fda2e8", "method": "GET", "status": 200, "duration_ms": 0.53, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:34.921469Z"}
+api-1  | INFO:     172.19.0.1:47792 - "GET /docs HTTP/1.1" 200 OK
+api-1  | {"request_id": "43f6639a-120a-4640-999f-08fc95fb6552", "method": "GET", "status": 200, "duration_ms": 5.06, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:34.929236Z"}
+api-1  | INFO:     172.19.0.1:47800 - "GET /openapi.json HTTP/1.1" 200 OK
+api-1  | {"request_id": "50aeeeb0-189f-480c-aacd-f925b962447d", "method": "POST", "status": 401, "duration_ms": 0.12, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:34.932272Z"}
+api-1  | INFO:     172.19.0.1:47812 - "POST /predict HTTP/1.1" 401 Unauthorized
+api-1  | {"request_id": "75794492-035c-4a21-b6da-816571f9be2b", "method": "POST", "status": 401, "duration_ms": 0.08, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:34.955407Z"}
+api-1  | INFO:     172.19.0.1:47818 - "POST /predict HTTP/1.1" 401 Unauthorized
+api-1  | {"request_id": "4d1b7d32-1aca-4023-8fbf-5ce01c2abf9d", "method": "POST", "status": 200, "duration_ms": 56.59, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.014816Z"}
+api-1  | INFO:     172.19.0.1:47830 - "POST /predict HTTP/1.1" 200 OK
+api-1  | {"request_id": "9c19da1c-9ff0-413c-a53f-ace4357e3b7e", "method": "POST", "status": 200, "duration_ms": 4.06, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.023250Z"}
+api-1  | INFO:     172.19.0.1:47832 - "POST /predict HTTP/1.1" 200 OK
+api-1  | {"request_id": "20566e4b-54ad-40f9-bcd5-5e7fe56fc658", "method": "POST", "status": 200, "duration_ms": 3.9, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.030244Z"}
+api-1  | INFO:     172.19.0.1:47842 - "POST /predict HTTP/1.1" 200 OK
+api-1  | {"request_id": "cb362b31-8dc2-427b-a530-5ea32f9f8206", "method": "POST", "status": 200, "duration_ms": 3.82, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.036780Z"}
+api-1  | INFO:     172.19.0.1:47854 - "POST /predict HTTP/1.1" 200 OK
+api-1  | {"request_id": "6134662b-5696-4421-9a49-01d1241898c2", "method": "POST", "status": 200, "duration_ms": 3.65, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.043414Z"}
+api-1  | INFO:     172.19.0.1:47870 - "POST /predict HTTP/1.1" 200 OK
+api-1  | {"request_id": "4452612b-1990-4f74-b5e1-2b669b021323", "method": "POST", "status": 429, "duration_ms": 0.08, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.046091Z"}
+api-1  | INFO:     172.19.0.1:47874 - "POST /predict HTTP/1.1" 429 Too Many Requests
+api-1  | {"request_id": "cbfe9ecb-9242-48cc-a9e3-8fa868a5108c", "method": "GET", "status": 200, "duration_ms": 0.95, "event": "request_completed", "level": "info", "timestamp": "2026-11-27T09:29:35.064737Z"}
+api-1  | INFO:     172.19.0.1:47880 - "GET /health HTTP/1.1" 200 OK

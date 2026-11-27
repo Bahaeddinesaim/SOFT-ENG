@@ -1,0 +1,39 @@
+@baseUrl = http://127.0.0.1:8000
+@apiKey = demo-local-only
+
+### Santé du modèle
+GET {{baseUrl}}/health
+
+### Clé absente · 401
+POST {{baseUrl}}/predict
+Content-Type: application/json
+
+{"quantity":3,"unit_price":50.0,"discount":0.10}
+
+### Prédiction valide
+POST {{baseUrl}}/predict
+X-API-Key: {{apiKey}}
+Content-Type: application/json
+
+{"quantity":3,"unit_price":50.0,"discount":0.10}
+
+### Quantité invalide : 422
+POST {{baseUrl}}/predict
+X-API-Key: {{apiKey}}
+Content-Type: application/json
+
+{"quantity":-1,"unit_price":50.0,"discount":0.10}
+
+### Remise invalide : 422
+POST {{baseUrl}}/predict
+X-API-Key: {{apiKey}}
+Content-Type: application/json
+
+{"quantity":3,"unit_price":50.0,"discount":1.0}
+
+### Champ inconnu : 422
+POST {{baseUrl}}/predict
+X-API-Key: {{apiKey}}
+Content-Type: application/json
+
+{"quantity":3,"unit_price":50.0,"discount":0.10,"unknown":true}

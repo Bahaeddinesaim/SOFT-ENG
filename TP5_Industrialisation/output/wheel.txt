@@ -1,0 +1,26 @@
+File Name                                             Modified             Size
+app/__init__.py                                2016-01-01 00:00:00            1
+app/config.py                                  2016-01-01 00:00:00          717
+app/dependencies.py                            2016-01-01 00:00:00          424
+app/main.py                                    2016-01-01 00:00:00         4764
+app/schemas.py                                 2016-01-01 00:00:00          678
+app/security.py                                2016-01-01 00:00:00          592
+app/services.py                                2016-01-01 00:00:00          750
+src/__init__.py                                2016-01-01 00:00:00            1
+src/initial.py                                 2016-01-01 00:00:00         2811
+src/sales_processing.py                        2016-01-01 00:00:00         4960
+src/storage.py                                 2016-01-01 00:00:00         1004
+sales_classification-2.0.0.dist-info/METADATA  2016-01-01 00:00:00         2507
+sales_classification-2.0.0.dist-info/WHEEL     2016-01-01 00:00:00           88
+sales_classification-2.0.0.dist-info/RECORD    2016-01-01 00:00:00         1029
+Processing <racine TP5>\dist\sales_classification-2.0.0-py3-none-any.whl
+Installing collected packages: sales-classification
+  Attempting uninstall: sales-classification
+    Found existing installation: sales-classification 2.0.0
+    Uninstalling sales-classification-2.0.0:
+      Successfully uninstalled sales-classification-2.0.0
+Successfully installed sales-classification-2.0.0
+<environnement wheel isol?>\Lib\site-packages\app\schemas.py
+<environnement wheel isol?>\Lib\site-packages\src\sales_processing.py
+2.0.0
+Retourner la probabilit� en suivant l'ordre des classes du mod�le.

@@ -1,0 +1,3 @@
+TP5_Industrialisation/.gitignore:7:.env	.env
+Quota .env : 5, fenêtre : 60 s
+Surcharge SOENFO_RATE_LIMIT : 3

@@ -1,0 +1,13 @@
+GET /health -> 200 (efa5cee1-959a-4ca6-98d5-9be0f0eb71e1)
+GET /docs -> 200 (5875263c-22b7-4db4-93b7-9e6187d01706)
+GET /openapi.json -> 200 (167ef490-978e-465b-8a77-6b35d27574cd)
+POST /predict -> 401 (6420d63e-139f-46de-a7f8-88a240397c2e)
+POST /predict -> 401 (a23f742b-37ca-460a-ba98-0fdf020c4b36)
+POST /predict -> 200 (97a1f63c-55f4-440a-a63d-dc990497d45a)
+POST /predict -> 200 (986d1525-6f62-4367-b50f-d86fdeb9b34c)
+POST /predict -> 200 (f2d0904a-8cf7-43c0-be6d-c452c5274b0d)
+POST /predict -> 200 (c321cfc7-d63c-4709-8c64-66bd98e5152c)
+POST /predict -> 200 (2433e1bd-50f7-4236-87d2-9de1487210b8)
+POST /predict -> 429 (b01394b3-eadf-4ef5-974f-4a77bdcefbd4)
+GET /health -> 200 (0bfded82-7e33-44b3-a295-456997b9a651)
+Prédiction : {"label": 1, "probability": 0.6808324165160375, "model_version": "1.0.0"}

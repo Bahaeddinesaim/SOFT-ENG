@@ -1,0 +1,62 @@
+ Image soenfo-tp5-validation-api Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 673B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 427B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 0.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 145B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.26kB done
+#5 DONE 0.0s
+
+#6 [1/7] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#6 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#6 DONE 0.0s
+
+#7 [3/7] RUN pip install --no-cache-dir poetry==2.1.3
+#7 CACHED
+
+#8 [4/7] COPY pyproject.toml poetry.lock ./
+#8 CACHED
+
+#9 [2/7] WORKDIR /service
+#9 CACHED
+
+#10 [5/7] RUN poetry install --only main --no-root --no-interaction
+#10 CACHED
+
+#11 [6/7] COPY app ./app
+#11 DONE 0.0s
+
+#12 [7/7] COPY src ./src
+#12 DONE 0.0s
+
+#13 exporting to image
+#13 exporting layers 0.1s done
+#13 exporting manifest sha256:782236ba8734b38c0f994e54d846d877b8d9ffb2bfe72e817b2c6abd3fef2e63 0.0s done
+#13 exporting config sha256:6f0fcef6e18cb5a24dd6b395299faf008e132b8879ea1f85a7e0ecacc8822e6c 0.0s done
+#13 exporting attestation manifest sha256:f125c69ccf2eb7bc28e0b89771439542ad62236d431e13e79367b0216d294902 0.0s done
+#13 exporting manifest list sha256:7955c9efeddd6d9fd58e1837b2dabc7afe584389b76bd05a9e94f12033b18f8c 0.0s done
+#13 naming to docker.io/library/soenfo-tp5-validation-api:latest
+#13 naming to docker.io/library/soenfo-tp5-validation-api:latest done
+#13 unpacking to docker.io/library/soenfo-tp5-validation-api:latest 0.1s done
+#13 DONE 0.3s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image soenfo-tp5-validation-api Built 
+ Network soenfo-tp5-validation_default Creating 
+ Network soenfo-tp5-validation_default Created 
+ Container soenfo-tp5-validation-api-1 Creating 
+ Container soenfo-tp5-validation-api-1 Created 
+ Container soenfo-tp5-validation-api-1 Starting 
+ Container soenfo-tp5-validation-api-1 Started 

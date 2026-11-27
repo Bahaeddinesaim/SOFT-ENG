@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+.env
+dist/
+docs/_build/
+models/*.joblib
+models/metrics.json
+output/uvicorn.log
+output/docker-build.txt
+output/git_history.txt
+output/git_status.txt

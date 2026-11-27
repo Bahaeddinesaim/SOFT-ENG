@@ -1,0 +1,6 @@
+ Container soenfo-tp5-validation-api-1 Stopping 
+ Container soenfo-tp5-validation-api-1 Stopped 
+ Container soenfo-tp5-validation-api-1 Removing 
+ Container soenfo-tp5-validation-api-1 Removed 
+ Network soenfo-tp5-validation_default Removing 
+ Network soenfo-tp5-validation_default Removed 
